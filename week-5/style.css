@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+:root{--tinta:#14343b;--utama:#0f766e;--aksen:#f2b134;--latar:#eef3f2;--kartu:#fff;--garis:#cddbd8;--bahaya:#b42318}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--latar);color:var(--tinta);line-height:1.5;padding:24px 16px}
+main{max-width:520px;margin:auto}
+h1{font-size:1.6rem;margin-bottom:16px}
+.kartu{background:var(--kartu);border:1px solid var(--garis);border-radius:14px;padding:20px;margin-bottom:16px}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--garis);border-radius:8px;font:inherit;background:#fff;color:inherit}
+input[type=checkbox]{width:auto;margin-right:8px}
+:focus-visible{outline:3px solid var(--aksen);outline-offset:1px}
+button{margin-top:14px;padding:10px 18px;border:0;border-radius:8px;background:var(--utama);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+button.sekunder{background:#e2ecea;color:var(--tinta)}
+button.hapus{background:var(--bahaya)}
+.galat{display:block;color:var(--bahaya);font-size:.85rem}
+/* ===== Layout dashboard ===== */
+html{scroll-behavior:smooth}
+body{display:grid;grid-template-columns:220px 1fr;padding:0;min-height:100vh}
+aside{background:var(--tinta);color:#fff;padding:24px 18px;display:flex;flex-direction:column;gap:6px;position:sticky;top:0;height:100vh}
+aside strong{font-size:1.2rem;margin-bottom:18px;color:var(--aksen)}
+aside a{color:#fff;text-decoration:none;padding:8px 10px;border-radius:8px}
+aside a:hover{background:#ffffff1f}
+main{max-width:1000px;width:100%;padding:28px;min-width:0}
+.statistik{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.statistik b{display:block;font-size:2.2rem;font-weight:800;color:var(--utama)}
+.kisi{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 14px;align-items:end}
+.gulir{overflow-x:auto;margin-top:14px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--garis);white-space:nowrap}
+tbody tr:nth-child(even){background:#f6f9f8}
+tbody tr:hover{background:#fdf1d6}
+td button{margin:0 4px 0 0;padding:5px 10px;font-size:.85rem}
+.lencana{padding:3px 10px;border-radius:99px;background:#d5efe9;font-size:.8rem;font-weight:600}
+.lencana.Cuti{background:#fde8b8}
+@media(max-width:720px){
+ body{display:block}
+ aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center}
+ aside strong{width:100%;margin:0}
+ main{padding:16px}
+}

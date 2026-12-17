@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Validasi Form</title>
+<link rel="stylesheet" href="tema.css">
+</head>
+<body>
+<main><h1>Validasi Form</h1>
+<form id="f" class="kartu" novalidate>
+<label>Nama lengkap<input name="nama"></label><small class="galat"></small>
+<label>Alamat<textarea name="alamat"></textarea></label><small class="galat"></small>
+<label>Email<input name="email" type="email"></label><small class="galat"></small>
+<label>Password<input name="sandi" type="password"></label><small class="galat"></small>
+<label>Mata kuliah<select name="matkul"><option value="">Pilih</option><option>Pemrograman Web</option><option>Basis Data</option></select></label><small class="galat"></small>
+<label>Perguruan tinggi<input name="kampus"></label><small class="galat"></small>
+<label><input name="setuju" type="checkbox">Data yang saya isi benar</label><small class="galat"></small>
+<button>Kirim</button> <button type="reset" class="sekunder">Kosongkan</button>
+<p id="ok" role="status"></p>
+</form></main>
+<script src="script.js"></script>
+</body>
+</html>

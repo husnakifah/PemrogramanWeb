@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registrasi Mata Kuliah</title>
+<link rel="stylesheet" href="tema.css">
+</head>
+<body>
+<main><h1>Registrasi Mata Kuliah</h1>
+<form id="f" class="kartu" autocomplete="off">
+<label for="nama">Nama mahasiswa</label>
+<input id="nama" required role="combobox" aria-controls="saran" aria-expanded="false">
+<ul id="saran" role="listbox" hidden></ul>
+<label for="nim">NIM</label><input id="nim" required pattern="\d{8,12}" title="8-12 digit">
+<label for="matkul">Mata kuliah</label><select id="matkul" required></select>
+<label for="dosen">Dosen</label><select id="dosen" required></select>
+<button>Daftar</button>
+</form>
+<div id="hasil" class="kartu" hidden></div></main>
+<style>#saran{list-style:none;padding:4px;border:1px solid var(--garis);border-radius:8px}#saran li{padding:6px 10px;border-radius:6px;cursor:pointer}#saran li[aria-selected=true],#saran li:hover{background:#fdf1d6}#hasil{white-space:pre-line}</style>
+<script src="script.js"></script>
+</body>
+</html>

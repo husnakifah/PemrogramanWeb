@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pencarian Kode Pos</title>
+<link rel="stylesheet" href="tema.css">
+</head>
+<body>
+<main><h1>Pencarian Kode Pos Indonesia</h1>
+<div class="kartu">
+<label for="prov">Provinsi</label><select id="prov"></select>
+<label for="kab">Kabupaten / Kota</label><select id="kab" disabled></select>
+<label for="kec">Kecamatan</label><select id="kec" disabled></select>
+<p id="status" role="status"></p>
+</div>
+<div id="hasil"></div></main>
+<script src="data/provinsi.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

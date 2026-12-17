@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+:root{--tinta:#14343b;--utama:#0f766e;--aksen:#f2b134;--latar:#eef3f2;--kartu:#fff;--garis:#cddbd8;--bahaya:#b42318}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--latar);color:var(--tinta);line-height:1.5;padding:24px 16px}
+main{max-width:520px;margin:auto}
+h1{font-size:1.6rem;margin-bottom:16px}
+.kartu{background:var(--kartu);border:1px solid var(--garis);border-radius:14px;padding:20px;margin-bottom:16px}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--garis);border-radius:8px;font:inherit;background:#fff;color:inherit}
+input[type=checkbox]{width:auto;margin-right:8px}
+:focus-visible{outline:3px solid var(--aksen);outline-offset:1px}
+button{margin-top:14px;padding:10px 18px;border:0;border-radius:8px;background:var(--utama);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+button.sekunder{background:#e2ecea;color:var(--tinta)}
+button.hapus{background:var(--bahaya)}
+.galat{display:block;color:var(--bahaya);font-size:.85rem}
+body{padding-top:0}
+nav{display:flex;gap:18px;flex-wrap:wrap;max-width:800px;margin:0 auto 24px;padding:16px 0;border-bottom:3px solid var(--aksen)}
+a{color:var(--utama);font-weight:600}
+main{max-width:800px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--garis)}
+td form{display:inline}
+td button{margin:0;padding:4px 10px}
+.gulir{overflow-x:auto}
+@media print{nav,.noprint{display:none}body{background:#fff}}
